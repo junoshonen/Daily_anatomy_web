@@ -1,0 +1,101 @@
+{
+ "hi": [
+  "pika-hi.png"
+ ],
+ "happy": [
+  "pika-happy.png"
+ ],
+ "great": [
+  "pika-great.png"
+ ],
+ "sad": [
+  "pika-sad.png"
+ ],
+ "fight": [
+  "pika-fight.png"
+ ],
+ "party": [
+  "pika-party.png"
+ ],
+ "chars": [
+  {
+   "id": "pika",
+   "name": "피카츄",
+   "hi": [
+    "pika-hi.png"
+   ],
+   "happy": [
+    "pika-happy.png"
+   ],
+   "great": [
+    "pika-great.png"
+   ],
+   "sad": [
+    "pika-sad.png"
+   ],
+   "fight": [
+    "pika-fight.png"
+   ],
+   "party": [
+    "pika-party.png"
+   ]
+  },
+  {
+   "id": "monkey",
+   "name": "꼬마 엉숭이",
+   "hi": [
+    "mk2-00.png",
+    "mk2-02.png",
+    "mk2-10.png",
+    "mk2-33.png"
+   ],
+   "happy": [
+    "mk2-03.png",
+    "mk2-50.png",
+    "mk2-70.png",
+    "mk2-10.png"
+   ],
+   "great": [
+    "mk2-62.png",
+    "mk2-31.png"
+   ],
+   "sad": [
+    "mk2-21.png",
+    "mk2-72.png",
+    "mk2-22.png",
+    "mk2-63.png"
+   ],
+   "fight": [
+    "mk2-02.png",
+    "mk2-10.png"
+   ],
+   "party": [
+    "mk2-31.png",
+    "mk2-62.png",
+    "mk2-11.png"
+   ]
+  },
+  {
+   "id": "hangyo",
+   "name": "한교동",
+   "hi": [
+    "hangyo-hi.png"
+   ],
+   "happy": [
+    "hangyo-happy.png"
+   ],
+   "great": [
+    "hangyo-great.png"
+   ],
+   "sad": [
+    "hangyo-sad.png"
+   ],
+   "fight": [
+    "hangyo-fight.png"
+   ],
+   "party": [
+    "hangyo-party.png"
+   ]
+  }
+ ]
+}
