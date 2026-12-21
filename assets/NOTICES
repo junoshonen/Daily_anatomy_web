@@ -1870,6 +1870,7 @@ path_provider_android
 path_provider_foundation
 path_provider_linux
 path_provider_platform_interface
+path_provider_windows
 url_launcher
 url_launcher_android
 url_launcher_ios
@@ -5116,7 +5117,6 @@ flutter_lints
 google_identity_services_web
 google_sign_in
 google_sign_in_platform_interface
-path_provider_windows
 plugin_platform_interface
 url_launcher_platform_interface
 xdg_directories
